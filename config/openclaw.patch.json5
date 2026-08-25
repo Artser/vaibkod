@@ -1,0 +1,27 @@
+{
+  // Патч конфигурации OpenClaw для работы из России без VPN
+  // Провайдер: DeepSeek (api.deepseek.com доступен из РФ без прокси)
+  agents: {
+    defaults: {
+      model: {
+        primary: "deepseek/deepseek-chat",
+      },
+      memorySearch: {
+        enabled: false,
+      },
+    },
+  },
+  channels: {
+    telegram: {
+      enabled: true,
+      dmPolicy: "pairing",
+    },
+  },
+  plugins: {
+    entries: {
+      telegram: {
+        enabled: true,
+      },
+    },
+  },
+}

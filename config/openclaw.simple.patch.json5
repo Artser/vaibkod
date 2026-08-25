@@ -1,0 +1,22 @@
+{
+  tools: {
+    profile: "messaging",
+    deny: ["web_search", "web_fetch", "browser", "canvas"],
+  },
+  agents: {
+    defaults: {
+      subagents: {
+        maxConcurrent: 0,
+      },
+    },
+  },
+  hooks: {
+    internal: {
+      entries: {
+        "session-memory": {
+          enabled: false,
+        },
+      },
+    },
+  },
+}
